@@ -1,0 +1,17 @@
+{
+  "name": "playwright-demo-template",
+  "version": "1.0.0",
+  "description": "PlaywrightでE2Eテストを学ぶためのデモアプリケーション雛形",
+  "scripts": {
+    "serve": "npm http-server public -p 3000"
+  },
+  "keywords": [
+    "playwright",
+    "e2e",
+    "testing",
+    "demo",
+    "tutorial"
+  ],
+  "author": "",
+  "license": "MIT"
+}
